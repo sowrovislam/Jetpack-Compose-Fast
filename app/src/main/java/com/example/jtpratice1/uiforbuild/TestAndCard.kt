@@ -95,16 +95,13 @@ fun CardAndLayout() {
                     ) {
                         Text(
                             text = "MD Sowrov Islam",
-                            modifier = Modifier.align(Alignment.TopStart)
+                            modifier = Modifier.align(Alignment.TopCenter)
                         )
                         Text(
                             text = "Android Developer",
                             modifier = Modifier.align(Alignment.Center)
                         )
-                        Text(
-                            text = "Jetpack Compose",
-                            modifier = Modifier.align(Alignment.BottomEnd)
-                        )
+
 
                         Button(
                             onClick = { Toast.makeText(context, "Login clicked!", Toast.LENGTH_SHORT).show() },

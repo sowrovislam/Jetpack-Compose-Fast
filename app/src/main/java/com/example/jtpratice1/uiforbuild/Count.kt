@@ -26,7 +26,7 @@ fun LoginPage(navController: NavHostController) {
         modifier = Modifier
             .fillMaxSize()
             .background(Color(0xFFFFFFFF)) // light background
-            .padding(16.dp),
+            ,
         contentAlignment = Alignment.Center
     ) {
 
