@@ -61,6 +61,7 @@ fun CardAndLayout() {
                     Row(
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(16.dp)
+
                     ) {
                         Text(
                             text = "Click The File",
@@ -104,6 +105,17 @@ fun CardAndLayout() {
                             text = "Jetpack Compose",
                             modifier = Modifier.align(Alignment.BottomEnd)
                         )
+
+                        Button(
+                            onClick = { Toast.makeText(context, "Login clicked!", Toast.LENGTH_SHORT).show() },
+                            modifier = Modifier.height(50.dp)
+                                .align (Alignment.BottomEnd)
+                            ,
+                            shape = RoundedCornerShape(10.dp)
+
+                        ) {
+                            Text("Login", fontSize = 18.sp, color = Color.White)
+                        }
                     }
                 }
             }
